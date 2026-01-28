@@ -10,10 +10,11 @@ async function startServer() {
     console.log('📦 Database connected successfully');
 
     // Start server
-    app.listen(port, () => {
+    app.listen(port, '0.0.0.0', () => {
       console.log(`🚀 Server running on port ${port}`);
       console.log(`📋 Todo API ready at http://localhost:${port}/api`);
       console.log(`💚 Health check: http://localhost:${port}/api/health`);
+      console.log(`🌐 External access: http://0.0.0.0:${port}/api`);
     });
   } catch (error) {
     console.error('❌ Failed to start server:', error);
